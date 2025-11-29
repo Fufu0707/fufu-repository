@@ -1,0 +1,9 @@
+D:\新建文件夹 (5)\LibraryManage\Library.Models\bin\Debug\Library.Models.dll
+D:\新建文件夹 (5)\LibraryManage\Library.Models\bin\Debug\Library.Models.pdb
+D:\新建文件夹 (5)\LibraryManage\Library.Models\bin\Debug\SunnyUI.Common.dll
+D:\新建文件夹 (5)\LibraryManage\Library.Models\bin\Debug\SunnyUI.dll
+D:\新建文件夹 (5)\LibraryManage\Library.Models\obj\Debug\Library.Models.csproj.AssemblyReference.cache
+D:\新建文件夹 (5)\LibraryManage\Library.Models\obj\Debug\Library.Models.csproj.CoreCompileInputs.cache
+D:\新建文件夹 (5)\LibraryManage\Library.Models\obj\Debug\Library..95D8261F.Up2Date
+D:\新建文件夹 (5)\LibraryManage\Library.Models\obj\Debug\Library.Models.dll
+D:\新建文件夹 (5)\LibraryManage\Library.Models\obj\Debug\Library.Models.pdb

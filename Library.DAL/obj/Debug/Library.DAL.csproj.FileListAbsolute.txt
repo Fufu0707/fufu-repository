@@ -1,0 +1,11 @@
+D:\新建文件夹 (5)\LibraryManage\Library.DAL\bin\Debug\Library.DAL.dll
+D:\新建文件夹 (5)\LibraryManage\Library.DAL\bin\Debug\Library.DAL.pdb
+D:\新建文件夹 (5)\LibraryManage\Library.DAL\bin\Debug\Library.Models.dll
+D:\新建文件夹 (5)\LibraryManage\Library.DAL\bin\Debug\SunnyUI.Common.dll
+D:\新建文件夹 (5)\LibraryManage\Library.DAL\bin\Debug\SunnyUI.dll
+D:\新建文件夹 (5)\LibraryManage\Library.DAL\bin\Debug\Library.Models.pdb
+D:\新建文件夹 (5)\LibraryManage\Library.DAL\obj\Debug\Library.DAL.csproj.AssemblyReference.cache
+D:\新建文件夹 (5)\LibraryManage\Library.DAL\obj\Debug\Library.DAL.csproj.CoreCompileInputs.cache
+D:\新建文件夹 (5)\LibraryManage\Library.DAL\obj\Debug\Library..61D7EBAF.Up2Date
+D:\新建文件夹 (5)\LibraryManage\Library.DAL\obj\Debug\Library.DAL.dll
+D:\新建文件夹 (5)\LibraryManage\Library.DAL\obj\Debug\Library.DAL.pdb
